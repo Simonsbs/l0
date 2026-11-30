@@ -2,9 +2,9 @@
 
 I generated this snapshot automatically with `tests/benchmark_compare.sh`.
 
-- generated_utc: `2026-11-29T11:50:50Z`
-- host: `runnervm3lb7s`
-- kernel: `Linux 7.0.0-1020-azure x86_64`
+- generated_utc: `2026-11-30T13:29:08Z`
+- host: `ip-10-0-132-56`
+- kernel: `Linux 7.0.0-1018-aws x86_64`
 - l0c: `./bin/l0c`
 - gcc: `gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0`
 
@@ -20,8 +20,8 @@ This is an operational comparison, not a language-runtime microbenchmark.
 
 | Workload | L0 (`l0c`) ops/s | GCC C ops/s |
 |---|---:|---:|
-| Build minimal add artifact | 1418 | 29 |
-| Run minimal add artifact/program | 2654 | 1558 |
+| Build minimal add artifact | 2631 | 36 |
+| Run minimal add artifact/program | 3560 | 1913 |
 
 ## Notes
 
