@@ -2,12 +2,12 @@
 
 I generated this snapshot automatically with `tests/benchmark_apples_to_apples.sh`.
 
-- generated_utc: `2026-12-17T09:42:24Z`
-- host: `ip-10-0-130-162`
-- kernel: `Linux 7.0.0-1018-aws x86_64`
+- generated_utc: `2026-12-18T09:29:07Z`
+- host: `runnervmee2he`
+- kernel: `Linux 7.0.0-1024-azure x86_64`
 - l0c: `./bin/l0c`
 - gcc: `gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0`
-- cpu_model: `Intel(R) Xeon(R) 6975P-C`
+- cpu_model: `AMD EPYC 9V74 80-Core Processor`
 - cpu_topology: `CPU(s)=4 Thread(s) per core=2 Core(s) per socket=2 Socket(s)=1`
 - cpu_affinity: `0`
 - build iterations per sample: `80`
@@ -32,22 +32,22 @@ I compare multiple equivalent `f0(uint64_t,uint64_t,uint64_t,uint64_t,uint64_t,u
 
 | Kernel | L0 fixture | Build ops/s L0 (median) | Build ops/s GCC (median) | Build ratio L0/GCC | Runtime Mops/s L0 (median ± CI95) | Runtime Mops/s GCC (median ± CI95) | Runtime ratio L0/GCC | CI95% L0 | Stability |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| add.wrap (2-arg) | `tests/valid_add_v7.l0` | 1159.0000 | 92.0000 | 12.5978 | 431.7634 ± 5.0987 | 435.5474 ± 4.3194 | 0.9913 | 1.18% | ok |
-| sub.wrap (2-arg) | `tests/valid_sub.l0` | 1111.0000 | 92.0000 | 12.0761 | 443.0060 ± 3.8380 | 421.6318 ± 9.3257 | 1.0507 | 0.87% | ok |
-| mul.wrap (2-arg) | `tests/valid_mul.l0` | 1126.0000 | 92.0000 | 12.2391 | 369.1410 ± 0.5024 | 369.4832 ± 0.5229 | 0.9991 | 0.14% | ok |
-| and (2-arg) | `tests/valid_and.l0` | 1142.0000 | 92.0000 | 12.4130 | 435.0429 ± 10.9582 | 422.4709 ± 7.9021 | 1.0298 | 2.52% | ok |
-| xor (2-arg) | `tests/valid_xor.l0` | 1111.0000 | 92.0000 | 12.0761 | 448.2626 ± 4.3207 | 390.7500 ± 6.7980 | 1.1472 | 0.96% | ok |
-| cbr select (eq ? a : b) | `tests/valid_cbr_eq_select_v7.l0` | 1142.0000 | 93.0000 | 12.2796 | 441.1150 ± 5.7626 | 437.0287 ± 6.0806 | 1.0094 | 1.31% | ok |
-| memory roundtrip | `tests/valid_mem_roundtrip_v7.l0` | 1159.0000 | 94.0000 | 12.3298 | 387.9790 ± 2.9938 | 445.8273 ± 5.1422 | 0.8702 | 0.77% | ok |
-| call add (f0->f1) | `tests/valid_call_add_v7_lowered.l0` | 1126.0000 | 92.0000 | 12.2391 | 435.7417 ± 9.0233 | 430.9632 ± 9.7535 | 1.0111 | 2.07% | ok |
-| sum6 sysv | `tests/valid_sysv_abi_sum6_lowered.l0` | 1126.0000 | 89.0000 | 12.6517 | 446.3470 ± 9.8611 | 430.6876 ± 2.9784 | 1.0364 | 2.21% | ok |
+| add.wrap (2-arg) | `tests/valid_add_v7.l0` | 625.0000 | 54.0000 | 11.5741 | 263.0365 ± 1.6124 | 264.9563 ± 1.3515 | 0.9928 | 0.61% | ok |
+| sub.wrap (2-arg) | `tests/valid_sub.l0` | 629.0000 | 54.0000 | 11.6481 | 261.7253 ± 2.1314 | 262.5697 ± 1.7496 | 0.9968 | 0.81% | ok |
+| mul.wrap (2-arg) | `tests/valid_mul.l0` | 615.0000 | 53.0000 | 11.6038 | 264.5794 ± 1.5008 | 269.5453 ± 2.3221 | 0.9816 | 0.57% | ok |
+| and (2-arg) | `tests/valid_and.l0` | 629.0000 | 54.0000 | 11.6481 | 263.1641 ± 1.3450 | 263.8752 ± 2.7694 | 0.9973 | 0.51% | ok |
+| xor (2-arg) | `tests/valid_xor.l0` | 615.0000 | 54.0000 | 11.3889 | 263.1464 ± 1.2113 | 265.1109 ± 2.0783 | 0.9926 | 0.46% | ok |
+| cbr select (eq ? a : b) | `tests/valid_cbr_eq_select_v7.l0` | 625.0000 | 54.0000 | 11.5741 | 268.3085 ± 0.8704 | 264.3466 ± 0.7909 | 1.0150 | 0.32% | ok |
+| memory roundtrip | `tests/valid_mem_roundtrip_v7.l0` | 634.0000 | 56.0000 | 11.3214 | 263.1428 ± 0.5094 | 264.1500 ± 1.7604 | 0.9962 | 0.19% | ok |
+| call add (f0->f1) | `tests/valid_call_add_v7_lowered.l0` | 615.0000 | 53.0000 | 11.6038 | 263.6116 ± 1.9246 | 264.2072 ± 1.3038 | 0.9977 | 0.73% | ok |
+| sum6 sysv | `tests/valid_sysv_abi_sum6_lowered.l0` | 606.0000 | 52.0000 | 11.6538 | 266.9516 ± 2.8061 | 270.8761 ± 2.8612 | 0.9855 | 1.05% | ok |
 
 ## Aggregate
 
 | Metric | Value |
 |---|---:|
-| Geometric mean build ratio (L0/GCC) | 12.3210 |
-| Geometric mean runtime ratio (L0/GCC) | 1.0138 |
+| Geometric mean build ratio (L0/GCC) | 11.5568 |
+| Geometric mean runtime ratio (L0/GCC) | 0.9950 |
 | Kernels above runtime CI95 warning threshold | 0 |
 
 ## Interpretation
