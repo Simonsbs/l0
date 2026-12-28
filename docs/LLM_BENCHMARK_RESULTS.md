@@ -2,7 +2,7 @@
 
 I generated this report with `tests/llm_usability_bench.sh`.
 
-- generated_utc: `2026-12-27T10:43:28Z`
+- generated_utc: `2026-12-28T12:29:09Z`
 - mode: `reference`
 - max_attempts: `1`
 - total_tasks: `6`
